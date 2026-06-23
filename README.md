@@ -128,7 +128,13 @@ http://localhost:5173
 
 ## Environment Variables
 
-Create:
+Environment variables are optional.
+
+By default, Docker Compose runs the application in **Mock AI mode**, so no API key is required.
+
+### Optional OpenAI Configuration
+
+To use OpenAI instead of Mock AI, create:
 
 ```text
 backend/.env
@@ -137,15 +143,11 @@ backend/.env
 Example:
 
 ```env
-AI_MODE=mock
-```
-
-For OpenAI:
-
-```env
 AI_MODE=openai
 OPENAI_API_KEY=your_api_key_here
 ```
+
+Then restart the application.
 
 ---
 
@@ -156,6 +158,10 @@ Build and run all services:
 ```bash
 docker compose up --build
 ```
+
+> **Note:** Docker Compose runs in Mock AI mode by default and does not require an OpenAI API key.
+>
+> To enable OpenAI mode, create a `backend/.env` file with your API key and restart the containers.
 
 Frontend:
 

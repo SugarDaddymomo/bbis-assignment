@@ -6,8 +6,8 @@ services:
     container_name: support-triage-backend
     ports:
       - "8000:8000"
-    env_file:
-      - ./backend/.env
+    environment:
+      AI_MODE: mock
 
   frontend:
     build: ./frontend
