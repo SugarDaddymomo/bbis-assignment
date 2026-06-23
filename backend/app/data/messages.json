@@ -1,0 +1,74 @@
+[
+  {
+    "id": "msg_001",
+    "customerName": "Rahul Sharma",
+    "email": "rahul@example.com",
+    "text": "I was charged twice this month and nobody is responding. Please refund immediately.",
+    "status": "reviewed",
+    "createdAt": "2026-06-20T10:30:00Z",
+    "reviewed": true
+  },
+  {
+    "id": "msg_002",
+    "customerName": "Priya Singh",
+    "email": "priya@example.com",
+    "text": "I cannot log into my account even after resetting my password.",
+    "status": "reviewed",
+    "createdAt": "2026-06-21T08:15:00Z",
+    "reviewed": true
+  },
+  {
+    "id": "msg_003",
+    "customerName": "Amit Verma",
+    "email": "amit@example.com",
+    "text": "Your service is terrible. I have contacted support three times and nobody has helped me. This is completely unacceptable.",
+    "status": "pending",
+    "createdAt": "2026-06-21T11:00:00Z",
+    "reviewed": false
+  },
+  {
+    "id": "msg_004",
+    "customerName": "Sneha Kapoor",
+    "email": "sneha@example.com",
+    "text": "It would be great if your platform could support exporting reports directly to Excel.",
+    "status": "pending",
+    "createdAt": "2026-06-21T14:20:00Z",
+    "reviewed": false
+  },
+  {
+    "id": "msg_005",
+    "customerName": "Vikram Joshi",
+    "email": "vikram@example.com",
+    "text": "The application crashes every time I try to upload a PDF document larger than 10MB.",
+    "status": "pending",
+    "createdAt": "2026-06-22T09:10:00Z",
+    "reviewed": false
+  },
+  {
+    "id": "msg_006",
+    "customerName": "Anjali Mehta",
+    "email": "anjali@example.com",
+    "text": "I canceled my subscription last week but I still have not received my refund.",
+    "status": "pending",
+    "createdAt": "2026-06-22T12:45:00Z",
+    "reviewed": false
+  },
+  {
+    "id": "msg_007",
+    "customerName": "Neha Gupta",
+    "email": "neha@example.com",
+    "text": "I think somebody accessed my account without permission. Please investigate immediately and secure my account.",
+    "status": "pending",
+    "createdAt": "2026-06-22T15:45:00Z",
+    "reviewed": false
+  },
+  {
+    "id": "msg_008",
+    "customerName": "Rohan Malhotra",
+    "email": "rohan@example.com",
+    "text": "Do you offer annual subscription plans and what payment methods do you accept?",
+    "status": "pending",
+    "createdAt": "2026-06-23T09:00:00Z",
+    "reviewed": false
+  }
+]
